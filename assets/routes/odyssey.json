@@ -1,0 +1,63 @@
+{
+  "id": "odyssey",
+  "worldId": "greek_myth",
+  "category": "public_domain",
+  "title": { "ru": "Одиссея: домой из Трои", "en": "The Odyssey: Home from Troy" },
+  "tagline": {
+    "ru": "Десять лет скитаний по Средиземному морю, сжатые до 1000 реальных километров.",
+    "en": "Ten years of wandering the Mediterranean, compressed to 1,000 real kilometres." },
+  "lengthKm": 4000,
+  "worldScale": 4.0,
+  "points": [
+    [0.90, 0.14], [0.78, 0.20], [0.82, 0.32], [0.70, 0.40], [0.60, 0.34],
+    [0.52, 0.44], [0.58, 0.56], [0.46, 0.64], [0.34, 0.58], [0.26, 0.68],
+    [0.34, 0.80], [0.20, 0.86], [0.12, 0.76], [0.10, 0.60]
+  ],
+  "milestones": [
+    { "id": "troy", "atKm": 0,
+      "title": { "ru": "Троя", "en": "Troy" },
+      "story": {
+        "ru": "Город пал. Одиссей грузит корабли и берёт курс на родную Итаку. Он ещё не знает, что путь займёт десять лет.",
+        "en": "The city has fallen. Odysseus loads the ships and sets course for Ithaca. He does not yet know the voyage will take ten years." } },
+    { "id": "ismarus", "atKm": 400,
+      "title": { "ru": "Земля киконов", "en": "Land of the Cicones" },
+      "story": {
+        "ru": "Первая остановка оборачивается стычкой. Часть людей не вернулась на корабли.",
+        "en": "The first landfall turns into a skirmish. Some of the crew never make it back to the ships." } },
+    { "id": "lotus", "atKm": 800,
+      "title": { "ru": "Остров лотофагов", "en": "Island of the Lotus-Eaters" },
+      "story": {
+        "ru": "Местные угощают сладким плодом, и кто его попробует, забывает о доме. Одиссей силой возвращает товарищей на борт.",
+        "en": "The locals offer a sweet fruit, and whoever tastes it forgets home. Odysseus drags his companions back aboard." } },
+    { "id": "cyclops", "atKm": 1300,
+      "title": { "ru": "Пещера Циклопа", "en": "The Cyclops' Cave" },
+      "story": {
+        "ru": "Великан Полифем запирает гостей в пещере. Одиссей называет себя «Никто» и находит выход хитростью, а не силой.",
+        "en": "The giant Polyphemus traps his guests in the cave. Odysseus calls himself 'Nobody' and escapes by cunning, not strength." } },
+    { "id": "aeolus", "atKm": 1800,
+      "title": { "ru": "Остров Эола", "en": "Island of Aeolus" },
+      "story": {
+        "ru": "Повелитель ветров дарит мех с бурями. Итака уже видна, но команда открывает мех из любопытства, и ветры уносят корабли назад.",
+        "en": "The keeper of the winds gives a bag of storms. Ithaca is already in sight, but the crew opens it out of curiosity and the winds blow the ships back." } },
+    { "id": "circe", "atKm": 2400,
+      "title": { "ru": "Дом Кирки", "en": "Circe's Hall" },
+      "story": {
+        "ru": "Волшебница превращает людей в зверей. Одиссей возвращает им облик и целый год гостит у Кирки, прежде чем она указывает путь.",
+        "en": "The sorceress turns men into beasts. Odysseus restores them and stays a year before Circe shows the way." } },
+    { "id": "scylla", "atKm": 2900,
+      "title": { "ru": "Между Сциллой и Харибдой", "en": "Between Scylla and Charybdis" },
+      "story": {
+        "ru": "С одной стороны чудовище, с другой водоворот. Приходится выбирать меньшую потерю.",
+        "en": "A monster on one side, a whirlpool on the other. You must choose the lesser loss." } },
+    { "id": "calypso", "atKm": 3400,
+      "title": { "ru": "Остров Калипсо", "en": "Calypso's Island" },
+      "story": {
+        "ru": "Семь лет нимфа удерживает героя на острове. Наконец боги велят отпустить его, и он строит плот.",
+        "en": "For seven years the nymph keeps the hero on her island. At last the gods order his release and he builds a raft." } },
+    { "id": "ithaca", "atKm": 4000,
+      "title": { "ru": "Итака", "en": "Ithaca" },
+      "story": {
+        "ru": "Берег родного острова. Двадцать лет прошло с тех пор, как Одиссей ушёл. Дома его ждут.",
+        "en": "The shore of his own island. Twenty years have passed since Odysseus left. Home is waiting." } }
+  ]
+}

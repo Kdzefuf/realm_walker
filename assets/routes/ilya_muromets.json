@@ -1,0 +1,48 @@
+{
+  "id": "ilya_muromets",
+  "worldId": "byliny",
+  "category": "public_domain",
+  "title": { "ru": "Путь Ильи Муромца", "en": "The Road of Ilya Muromets" },
+  "tagline": {
+    "ru": "От села Карачарово до Киева по прямоезжей дороге из былин.",
+    "en": "From the village of Karacharovo to Kyiv along the straight road of the old bylinas." },
+  "lengthKm": 1000,
+  "worldScale": 1.0,
+  "points": [
+    [0.88, 0.20], [0.76, 0.26], [0.66, 0.18], [0.56, 0.26], [0.60, 0.38],
+    [0.48, 0.46], [0.36, 0.40], [0.26, 0.48], [0.30, 0.60], [0.20, 0.70],
+    [0.28, 0.80], [0.14, 0.86]
+  ],
+  "milestones": [
+    { "id": "karacharovo", "atKm": 0,
+      "title": { "ru": "Карачарово", "en": "Karacharovo" },
+      "story": {
+        "ru": "Тридцать лет Илья не мог встать. Но калики перехожие напоили его водой, и ноги ожили. Теперь у него одна дорога.",
+        "en": "For thirty years Ilya could not stand. Wandering pilgrims gave him water, and his legs came alive. Now he has only one road." } },
+    { "id": "murom", "atKm": 90,
+      "title": { "ru": "Муром", "en": "Murom" },
+      "story": {
+        "ru": "Родители благословляют его в путь. Илья берёт коня, меч и обещание служить Киеву.",
+        "en": "His parents bless the journey. Ilya takes a horse, a sword, and a vow to serve Kyiv." } },
+    { "id": "chernigov", "atKm": 300,
+      "title": { "ru": "Чернигов", "en": "Chernihiv" },
+      "story": {
+        "ru": "Вражья сила обложила город. Илья вступает в бой, и осада снята. Горожане зовут его остаться воеводой, но он идёт дальше.",
+        "en": "A hostile host has surrounded the town. Ilya enters the fight and the siege is broken. The townsfolk beg him to stay as their commander, but he rides on." } },
+    { "id": "forest", "atKm": 480,
+      "title": { "ru": "Брянские леса", "en": "The Bryansk Forests" },
+      "story": {
+        "ru": "Дорогу в лесу перекрыл Соловей-разбойник: свистом он сбивает с ног и коней, и людей. Илья метко отвечает ему стрелой.",
+        "en": "In the forest the bandit Nightingale blocks the road: his whistle knocks down horses and men alike. Ilya answers with a well-aimed arrow." } },
+    { "id": "dnieper", "atKm": 750,
+      "title": { "ru": "Днепровские кручи", "en": "The Dnieper Bluffs" },
+      "story": {
+        "ru": "Широкая река блестит внизу, а на высоком берегу уже видны купола. Киев близко.",
+        "en": "A broad river glitters below, and on the high bank domes are already visible. Kyiv is near." } },
+    { "id": "kyiv", "atKm": 1000,
+      "title": { "ru": "Киев", "en": "Kyiv" },
+      "story": {
+        "ru": "Князь Владимир принимает героя за своим столом. Дорога пройдена, и впереди новые подвиги.",
+        "en": "Prince Vladimir welcomes the hero to his table. The road is done, and more deeds lie ahead." } }
+  ]
+}

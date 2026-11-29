@@ -1,0 +1,59 @@
+{
+  "id": "ember_road",
+  "worldId": "ember_realm",
+  "category": "original",
+  "title": { "ru": "Дорога к Огненной горе", "en": "The Ember Road" },
+  "tagline": {
+    "ru": "Донеси последний огонь очага до вулкана, пока не погасла зима.",
+    "en": "Carry the last hearth-fire to the volcano before winter puts it out."
+  },
+  "lengthKm": 900,
+  "worldScale": 1.0,
+  "points": [
+    [0.10, 0.88], [0.22, 0.80], [0.30, 0.68], [0.20, 0.58], [0.28, 0.46],
+    [0.44, 0.50], [0.56, 0.58], [0.68, 0.52], [0.62, 0.40], [0.50, 0.30],
+    [0.58, 0.20], [0.72, 0.16], [0.84, 0.22], [0.88, 0.10]
+  ],
+  "milestones": [
+    { "id": "start", "atKm": 0,
+      "title": { "ru": "Тихая Лощина", "en": "Quiet Hollow" },
+      "story": {
+        "ru": "На рассвете староста вручает тебе запечатанный фонарь. В нём последний огонь очага деревни. Если он дойдёт до кратера, зима отступит.",
+        "en": "At dawn the village elder hands you a sealed lantern. It holds the last hearth-fire of the village. If it reaches the crater, winter will retreat." } },
+    { "id": "bridge", "atKm": 60,
+      "title": { "ru": "Мост Трёх Сестёр", "en": "Bridge of the Three Sisters" },
+      "story": {
+        "ru": "Три каменные арки перекинуты через ледяную реку. Говорят, каждая помнит шаги тех, кто прошёл раньше. Твои она запоминает тоже.",
+        "en": "Three stone arches span the icy river. They say each one remembers the footsteps of those who crossed before. Yours are remembered now too." } },
+    { "id": "roots", "atKm": 180,
+      "title": { "ru": "Лес Шепчущих Корней", "en": "Whispering Roots" },
+      "story": {
+        "ru": "Корни здесь выступают из земли, как пальцы. Фонарь в твоих руках светится ярче: лес узнаёт огонь и расступается.",
+        "en": "Roots reach out of the ground like fingers. Your lantern glows brighter; the forest knows fire and parts before you." } },
+    { "id": "ferry", "atKm": 340,
+      "title": { "ru": "Ярмарка на Серой Переправе", "en": "Grey Ferry Market" },
+      "story": {
+        "ru": "Торговцы меняют сушёные яблоки на новости. Все говорят одно: перевал закроют до первых заморозков. Нужно спешить.",
+        "en": "Traders swap dried apples for news. They all say the same thing: the pass will close at the first frost. There is no time to waste." } },
+    { "id": "pass", "atKm": 520,
+      "title": { "ru": "Перевал Холодного Ветра", "en": "Coldwind Pass" },
+      "story": {
+        "ru": "Ветер тянет за плащ, пытаясь отнять огонь. Ты прикрываешь фонарь ладонью и идёшь вперёд шаг за шагом.",
+        "en": "The wind tugs at your cloak, trying to steal the flame. You shield the lantern with your palm and press on, step by step." } },
+    { "id": "wastes", "atKm": 700,
+      "title": { "ru": "Багровые пустоши", "en": "The Crimson Wastes" },
+      "story": {
+        "ru": "Земля здесь красная и тёплая. Следы старых путников засыпаны пеплом, но дорога угадывается: она идёт туда, где горизонт светится.",
+        "en": "The ground is red and warm. Old travellers' tracks are buried in ash, but the road is clear: it leads where the horizon glows." } },
+    { "id": "slope", "atKm": 850,
+      "title": { "ru": "Склон Огненной горы", "en": "Slope of the Ember Mountain" },
+      "story": {
+        "ru": "Камни гудят под ногами. До кратера остаётся последний подъём.",
+        "en": "The stones hum beneath your feet. One last climb to the crater." } },
+    { "id": "crater", "atKm": 900,
+      "title": { "ru": "Кратер", "en": "The Crater" },
+      "story": {
+        "ru": "Ты наклоняешь фонарь над жерлом. Огонь вспыхивает, гора отвечает глубоким гулом, и по склонам ползёт тепло. Зима отступает. Ты дошёл.",
+        "en": "You tilt the lantern over the vent. The flame leaps, the mountain answers with a deep rumble, and warmth spreads down the slopes. Winter retreats. You made it." } }
+  ]
+}
